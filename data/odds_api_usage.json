@@ -30,6 +30,54 @@
    "used": 4,
    "remaining": 496,
    "params": {}
+  },
+  {
+   "at": "2026-12-03T20:30:49+00:00",
+   "kind": "events",
+   "status": 200,
+   "cost": 0,
+   "used": 0,
+   "remaining": 500,
+   "params": {}
+  },
+  {
+   "at": "2026-12-03T20:30:50+00:00",
+   "kind": "event_odds",
+   "status": 200,
+   "cost": 2,
+   "used": 2,
+   "remaining": 498,
+   "params": {
+    "regions": "us",
+    "markets": "player_points,player_rebounds",
+    "oddsFormat": "decimal"
+   }
+  },
+  {
+   "at": "2026-12-03T20:30:50+00:00",
+   "kind": "event_odds",
+   "status": 200,
+   "cost": 2,
+   "used": 4,
+   "remaining": 496,
+   "params": {
+    "regions": "us",
+    "markets": "player_points,player_rebounds",
+    "oddsFormat": "decimal"
+   }
+  },
+  {
+   "at": "2026-12-03T20:30:50+00:00",
+   "kind": "event_odds",
+   "status": 200,
+   "cost": 2,
+   "used": 6,
+   "remaining": 494,
+   "params": {
+    "regions": "us",
+    "markets": "player_points,player_rebounds",
+    "oddsFormat": "decimal"
+   }
   }
  ]
 }

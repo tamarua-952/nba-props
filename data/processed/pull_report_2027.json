@@ -1,0 +1,13 @@
+{
+ "season": 2027,
+ "scheduled_completed": 322,
+ "games": 322,
+ "player_rows": 8487,
+ "espn_gaps": 0,
+ "bbref_filled": [],
+ "failures": [],
+ "espn_network_calls": 379,
+ "bbref_network_calls": 0,
+ "games_with_spread": 322,
+ "box_points_short_of_team_score": []
+}

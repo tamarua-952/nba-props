@@ -1,0 +1,9 @@
+date,game_id,tip_nzt,player_id,player,team,opp,market,side,line,projection,model_prob,fair_odds,threshold,flags,consensus_line,betcha_line,betcha_price,closing_line,closing_over_price,closing_under_price,actual,result,pl_units,paper_pl_units,clv_pct,clv_line
+2026-12-04,401910087,Fri 4 Dec 14:00 NZT,4432822,Isaac Okoro,CHI,CLE,REB,under,4.5,2.8,0.8451,1.18,1.24,CONSENSUS_GAP,2.5,,,,,,,,,,,
+2026-12-04,401910089,Fri 4 Dec 16:00 NZT,5041955,Darryn Peterson,UTAH,POR,REB,under,5.5,4.3,0.7459,1.34,1.41,CONSENSUS_GAP,4.5,,,,,,,,,,,
+2026-12-04,401910089,Fri 4 Dec 16:00 NZT,5081727,Sidy Cissoko,POR,UTAH,REB,under,4.5,3.5,0.7254,1.38,1.45,CONSENSUS_GAP,3.5,,,,,,,,,,,
+2026-12-04,401910086,Fri 4 Dec 13:30 NZT,4278053,Davion Mitchell,MIA,WSH,REB,under,3.5,2.8,0.6982,1.43,1.5,CONSENSUS_GAP,2.5,,,,,,,,,,,
+2026-12-04,401910087,Fri 4 Dec 14:00 NZT,4431687,Patrick Williams,CHI,CLE,REB,under,3.5,2.8,0.6916,1.45,1.52,,2.5,,,,,,,,,,,
+2026-12-04,401910087,Fri 4 Dec 14:00 NZT,4066757,Sam Merrill,CLE,CHI,REB,under,3.5,2.9,0.6899,1.45,1.52,INJURY_PENDING,2.5,,,,,,,,,,,
+2026-12-04,401910089,Fri 4 Dec 16:00 NZT,4683678,Scoot Henderson,POR,UTAH,REB,under,3.5,2.9,0.6898,1.45,1.52,CONSENSUS_GAP,2.5,,,,,,,,,,,
+2026-12-04,401910086,Fri 4 Dec 13:30 NZT,4066261,Bam Adebayo,MIA,WSH,REB,over,8.5,10.5,0.6869,1.46,1.53,CONSENSUS_GAP,9.5,,,,,,,,,,,

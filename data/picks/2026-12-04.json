@@ -1,0 +1,29 @@
+{
+ "brief_date_nzt": "2026-12-04",
+ "games": [
+  {
+   "game_id": "401910087",
+   "tip_utc": "2026-12-04T01:00Z",
+   "home_name": "Chicago Bulls",
+   "away_name": "Cleveland Cavaliers",
+   "event_id": "3501807d08043d51846c1b0560635af4",
+   "closing_done": false
+  },
+  {
+   "game_id": "401910089",
+   "tip_utc": "2026-12-04T03:00Z",
+   "home_name": "Portland Trail Blazers",
+   "away_name": "Utah Jazz",
+   "event_id": "c2d0bca6e7481862bbe33b6af92850ed",
+   "closing_done": false
+  },
+  {
+   "game_id": "401910086",
+   "tip_utc": "2026-12-04T00:30Z",
+   "home_name": "Miami Heat",
+   "away_name": "Washington Wizards",
+   "event_id": "8710b631f69438db26a552b01d05929e",
+   "closing_done": false
+  }
+ ]
+}
